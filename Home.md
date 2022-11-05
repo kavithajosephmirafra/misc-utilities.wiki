@@ -1,4 +1,3 @@
-# Misc Utilities  
 
 ## HDL access routines  
 These routines provide an interface to the DPI/PLI implementation of backdoor access used by registers.  
